@@ -33,7 +33,6 @@ jobs:
           appearance: fixed
           height-preset: standard
           height-mode: linear
-          view-angle: low
           background: transparent
           output: dist/city-dark.svg
 
@@ -48,7 +47,6 @@ jobs:
           appearance: fixed
           height-preset: standard
           height-mode: linear
-          view-angle: low
           background: transparent
           output: dist/city-light.svg
 
