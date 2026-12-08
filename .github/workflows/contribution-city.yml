@@ -23,12 +23,14 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Generate dark contribution city
-        uses: partialHuman/contribution-city@96b08e073ca31d1eb96badeccb41a3044ed9d6bf # v1.3.0
+        uses: partialHuman/contribution-city@v1.4.0
         with:
           username: partialHuman
           token: ${{ secrets.GITHUB_TOKEN }}
           theme: profile
+          illustration-style: pixel-art
           layout: calendar
+          appearance: fixed
           height-preset: standard
           height-mode: linear
           view-angle: low
@@ -36,12 +38,14 @@ jobs:
           output: dist/city-dark.svg
 
       - name: Generate light contribution city
-        uses: partialHuman/contribution-city@96b08e073ca31d1eb96badeccb41a3044ed9d6bf # v1.3.0
+        uses: partialHuman/contribution-city@v1.4.0
         with:
           username: partialHuman
           token: ${{ secrets.GITHUB_TOKEN }}
           theme: profile-light
+          illustration-style: pixel-art
           layout: calendar
+          appearance: fixed
           height-preset: standard
           height-mode: linear
           view-angle: low
